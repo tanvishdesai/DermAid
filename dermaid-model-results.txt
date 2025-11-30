@@ -1,0 +1,59 @@
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 407s 123ms/step - AUC: 0.7927 - accuracy: 0.4430 - loss: 0.3292 - val_AUC: 0.8166 - val_accuracy: 0.3866 - val_loss: 0.2475
+Epoch 2/20
+/usr/local/lib/python3.11/dist-packages/keras/src/callbacks/model_checkpoint.py:209: UserWarning: Can save best model only with val_auc available, skipping.
+  self._save_model(epoch=epoch, batch=None, logs=logs)
+/usr/local/lib/python3.11/dist-packages/keras/src/callbacks/early_stopping.py:153: UserWarning: Early stopping conditioned on metric `val_auc` which is not available. Available metrics are: AUC,accuracy,loss,val_AUC,val_accuracy,val_loss
+  current = self.get_monitor_value(logs)
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9514 - accuracy: 0.7212 - loss: 0.1100 - val_AUC: 0.9518 - val_accuracy: 0.7259 - val_loss: 0.1006
+Epoch 3/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9733 - accuracy: 0.7928 - loss: 0.0721 - val_AUC: 0.9766 - val_accuracy: 0.7971 - val_loss: 0.0619
+Epoch 4/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9851 - accuracy: 0.8463 - loss: 0.0472 - val_AUC: 0.9516 - val_accuracy: 0.7119 - val_loss: 0.0947
+Epoch 5/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9891 - accuracy: 0.8699 - loss: 0.0384 - val_AUC: 0.9411 - val_accuracy: 0.7239 - val_loss: 0.1624
+Epoch 6/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9929 - accuracy: 0.8964 - loss: 0.0290 - val_AUC: 0.9536 - val_accuracy: 0.7219 - val_loss: 0.1356
+Epoch 7/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9951 - accuracy: 0.9170 - loss: 0.0226 - val_AUC: 0.9770 - val_accuracy: 0.8011 - val_loss: 0.0657
+Epoch 8/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9963 - accuracy: 0.9258 - loss: 0.0191 - val_AUC: 0.9088 - val_accuracy: 0.6574 - val_loss: 0.2011
+Epoch 9/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 253s 101ms/step - AUC: 0.9973 - accuracy: 0.9406 - loss: 0.0153 - val_AUC: 0.9626 - val_accuracy: 0.7658 - val_loss: 0.1171
+Epoch 10/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 253s 101ms/step - AUC: 0.9977 - accuracy: 0.9453 - loss: 0.0138 - val_AUC: 0.9717 - val_accuracy: 0.7984 - val_loss: 0.0891
+Epoch 11/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9984 - accuracy: 0.9557 - loss: 0.0113 - val_AUC: 0.9089 - val_accuracy: 0.6826 - val_loss: 0.3771
+Epoch 12/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 255s 102ms/step - AUC: 0.9986 - accuracy: 0.9577 - loss: 0.0102 - val_AUC: 0.8761 - val_accuracy: 0.6121 - val_loss: 0.3304
+Epoch 13/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9987 - accuracy: 0.9599 - loss: 0.0098 - val_AUC: 0.8835 - val_accuracy: 0.6813 - val_loss: 0.4672
+Epoch 14/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 253s 101ms/step - AUC: 0.9990 - accuracy: 0.9670 - loss: 0.0082 - val_AUC: 0.9453 - val_accuracy: 0.7738 - val_loss: 0.2018
+Epoch 15/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9992 - accuracy: 0.9682 - loss: 0.0075 - val_AUC: 0.9381 - val_accuracy: 0.7305 - val_loss: 0.1775
+Epoch 16/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 254s 102ms/step - AUC: 0.9993 - accuracy: 0.9712 - loss: 0.0071 - val_AUC: 0.9677 - val_accuracy: 0.8051 - val_loss: 0.1225
+Epoch 17/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 255s 102ms/step - AUC: 0.9994 - accuracy: 0.9729 - loss: 0.0069 - val_AUC: 0.9495 - val_accuracy: 0.7239 - val_loss: 0.1941
+Epoch 18/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 250s 100ms/step - AUC: 0.9995 - accuracy: 0.9736 - loss: 0.0058 - val_AUC: 0.9505 - val_accuracy: 0.7319 - val_loss: 0.1446
+Epoch 19/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 248s 99ms/step - AUC: 0.9994 - accuracy: 0.9733 - loss: 0.0062 - val_AUC: 0.9470 - val_accuracy: 0.7545 - val_loss: 0.1948
+Epoch 20/20
+2494/2494 ━━━━━━━━━━━━━━━━━━━━ 248s 100ms/step - AUC: 0.9994 - accuracy: 0.9746 - loss: 0.0059 - val_AUC: 0.9215 - val_accuracy: 0.7232 - val_loss: 0.2926
+Performing Test-Time Augmentation (TTA)...
+
+=== FINAL REPORT (With TTA) ===
+              precision    recall  f1-score   support
+
+       akiec       0.45      0.10      0.17        49
+         bcc       0.46      0.61      0.53        77
+         bkl       0.94      0.10      0.19       165
+          df       1.00      0.06      0.11        17
+         mel       0.67      0.04      0.07       167
+          nv       0.74      0.99      0.85      1006
+        vasc       0.75      0.68      0.71        22
+
+    accuracy                           0.72      1503
+   macro avg       0.72      0.37      0.37      1503
+weighted avg       0.73      0.72      0.64      1503

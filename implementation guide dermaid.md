@@ -32,24 +32,20 @@ graph TD
 4.  **Explanation Module:** Maps the predicted class to a user-friendly description and translates it.
 5.  **Report Card:** Generates a PDF or screen showing the image, diagnosis, and "Next Steps" (e.g., "Consult a doctor immediately").
 
-## ML Model & Training
-*   **Model Architecture:** **MobileNetV2** or **EfficientNet-B0**. These are designed for mobile devices (low latency, small size) which is crucial for rural deployment.
-*   **Training Strategy:** Transfer Learning. Load pre-trained MobileNetV2 (trained on ImageNet) and fine-tune the last few layers on skin lesion data.
-*   **Dataset:**
-    *   **HAM10000 ("Human Against Machine with 10000 training images"):** The gold standard dataset for dermatoscopic images.
-    *   **ISIC Archive:** International Skin Imaging Collaboration.
-*   **Classes:** `Melanoma` (Cancer), `Nevus` (Mole), `Benign Keratosis`, `Dermatofibroma`.
+## ML Model & Inference
+*   **Model Architecture:** **PanDerm (ViT-L/16)**. A state-of-the-art medical image segmentation model based on Vision Transformers.
+*   **Inference Strategy:** Use pre-trained PanDerm weights. No fine-tuning required.
+*   **Classes:** Binary segmentation (Lesion vs Background).
 
 ## Implementation Steps
-1.  **Data Setup:** Download HAM10000 dataset from Kaggle.
-2.  **Training (Colab):**
-    *   Load MobileNetV2 with `include_top=False`.
-    *   Add a GlobalAveragePooling layer and a Dense output layer (softmax).
-    *   Train for 20 epochs.
-    *   Save model as `.h5` and convert to TFLite (`.tflite`) if deploying on edge.
-3.  **Web App:**
-    *   Use **Gradio** for the fastest implementation.
-    *   `interface = gr.Interface(fn=predict_skin, inputs=gr.Image(), outputs="text")`.
-4.  **Localization:**
-    *   Inside the `predict_skin` function, take the English result and pass it to `googletrans` to get the Gujarati string.
-    *   Return both English and Gujarati text.
+1.  **Setup:**
+    *   Ensure the **PanDerm** repository is cloned into the `DermAid` folder.
+    *   Install dependencies: `pip install -r PanDerm/segmentation/requirements.txt` and `pip install mmengine mmsegmentation`.
+2.  **Model Weights:**
+    *   Download the **PanDerm ViT-L/16** model weights (e.g., `panderm_ll_data6_checkpoint-499.pth`).
+    *   Place the weights file in: `DermAid/PanDerm/segmentation/model_weights/`.
+3.  **Web App (Streamlit):**
+    *   Run the Streamlit app: `streamlit run app.py`.
+    *   Upload a skin lesion image.
+    *   The app will display the segmentation mask and overlay.
+
