@@ -14,7 +14,7 @@ CORS(app)  # Enable CORS for all routes
 
 # Add PanDerm/segmentation to path
 # Try to locate PanDerm relative to current working directory
-PANDERM_PATH = os.path.join(os.getcwd(), 'PanDerm', 'segmentation')
+PANDERM_PATH = os.path.abspath(os.path.join(os.getcwd(), '..', 'PanDerm', 'segmentation'))
 
 if PANDERM_PATH not in sys.path:
     sys.path.append(PANDERM_PATH)
